@@ -43,7 +43,7 @@ The API documentation is still under development and will be placed under the pr
 The detailed description for the project is [here](https://jmpcosta.github.io/arta).
 
 # Supported baselines
-The library wrappers the Xerces C++ 3.2 library version.
+The library wraps the Xerces C++ 3.2 library version.
 The library itself only imposes the requirement of using the C++11 Standard.
 
 # Build tools
